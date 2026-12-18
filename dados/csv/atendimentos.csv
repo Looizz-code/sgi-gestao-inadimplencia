@@ -1,0 +1,51 @@
+ID,Cliente,Data,Canal,Setor,Responsável,Resumo do atendimento,Próxima ação,Data próxima ação,Registrado por
+ATD-0001,CLI-0001,17/12/2026,WhatsApp,Financeiro,Revisor,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,26/12/2026,demo@exemplo.com
+ATD-0002,CLI-0004,14/12/2026,E-mail,Financeiro,Analista Financeiro,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0003,CLI-0006,12/12/2026,WhatsApp,Financeiro,Revisor,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,26/12/2026,demo@exemplo.com
+ATD-0004,CLI-0007,11/12/2026,Ligação,Financeiro,Analista Financeiro,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,27/12/2026,demo@exemplo.com
+ATD-0005,CLI-0010,17/12/2026,WhatsApp,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,20/12/2026,demo@exemplo.com
+ATD-0006,CLI-0011,16/12/2026,Ligação,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,19/12/2026,demo@exemplo.com
+ATD-0007,CLI-0013,14/12/2026,WhatsApp,Financeiro,Revisor,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0008,CLI-0015,12/12/2026,Ligação,Financeiro,Analista Financeiro,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,21/12/2026,demo@exemplo.com
+ATD-0009,CLI-0018,09/12/2026,WhatsApp,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,26/12/2026,demo@exemplo.com
+ATD-0010,CLI-0019,17/12/2026,Ligação,Financeiro,Revisor,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0011,CLI-0022,14/12/2026,WhatsApp,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,24/12/2026,demo@exemplo.com
+ATD-0012,CLI-0024,12/12/2026,E-mail,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,22/12/2026,demo@exemplo.com
+ATD-0013,CLI-0025,11/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,27/12/2026,demo@exemplo.com
+ATD-0014,CLI-0035,10/12/2026,Ligação,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,27/12/2026,demo@exemplo.com
+ATD-0015,CLI-0038,16/12/2026,WhatsApp,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,23/12/2026,demo@exemplo.com
+ATD-0016,CLI-0039,15/12/2026,Ligação,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,25/12/2026,demo@exemplo.com
+ATD-0017,CLI-0040,14/12/2026,E-mail,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,25/12/2026,demo@exemplo.com
+ATD-0018,CLI-0041,13/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,20/12/2026,demo@exemplo.com
+ATD-0019,CLI-0043,11/12/2026,Ligação,Financeiro,Analista Financeiro,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0020,CLI-0044,10/12/2026,E-mail,Financeiro,Revisor,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,19/12/2026,demo@exemplo.com
+ATD-0021,CLI-0048,15/12/2026,E-mail,Financeiro,Analista Financeiro,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,26/12/2026,demo@exemplo.com
+ATD-0022,CLI-0049,14/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,25/12/2026,demo@exemplo.com
+ATD-0023,CLI-0051,12/12/2026,Ligação,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,28/12/2026,demo@exemplo.com
+ATD-0024,CLI-0053,10/12/2026,WhatsApp,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,23/12/2026,demo@exemplo.com
+ATD-0025,CLI-0054,09/12/2026,WhatsApp,Financeiro,Revisor,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,23/12/2026,demo@exemplo.com
+ATD-0026,CLI-0057,15/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,28/12/2026,demo@exemplo.com
+ATD-0027,CLI-0058,14/12/2026,WhatsApp,Financeiro,Analista Financeiro,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0028,CLI-0059,13/12/2026,Ligação,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,25/12/2026,demo@exemplo.com
+ATD-0029,CLI-0065,16/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,28/12/2026,demo@exemplo.com
+ATD-0030,CLI-0069,12/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,28/12/2026,demo@exemplo.com
+ATD-0031,CLI-0070,11/12/2026,WhatsApp,Jurídico,Jurídico,Notificação extrajudicial enviada pelo Jurídico.,Aguardar prazo de 5 dias úteis,23/12/2026,demo@exemplo.com
+ATD-0032,CLI-0072,09/12/2026,E-mail,Financeiro,Analista Financeiro,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,27/12/2026,demo@exemplo.com
+ATD-0033,CLI-0073,17/12/2026,WhatsApp,Financeiro,Revisor,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0034,CLI-0081,09/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,19/12/2026,demo@exemplo.com
+ATD-0035,CLI-0085,14/12/2026,WhatsApp,Financeiro,Revisor,Pagamento confirmado no Asaas; cobrança encerrada.,,,demo@exemplo.com
+ATD-0036,CLI-0087,12/12/2026,Ligação,Financeiro,Revisor,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,20/12/2026,demo@exemplo.com
+ATD-0037,CLI-0089,10/12/2026,WhatsApp,Financeiro,Analista Financeiro,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,22/12/2026,demo@exemplo.com
+ATD-0038,CLI-0092,16/12/2026,E-mail,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,19/12/2026,demo@exemplo.com
+ATD-0039,CLI-0095,13/12/2026,Ligação,Financeiro,Analista Financeiro,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,26/12/2026,demo@exemplo.com
+ATD-0040,CLI-0096,12/12/2026,E-mail,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,22/12/2026,demo@exemplo.com
+ATD-0041,CLI-0097,11/12/2026,WhatsApp,Financeiro,Revisor,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,20/12/2026,demo@exemplo.com
+ATD-0042,CLI-0099,09/12/2026,Ligação,Financeiro,Analista Financeiro,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,21/12/2026,demo@exemplo.com
+ATD-0043,CLI-0100,17/12/2026,E-mail,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,20/12/2026,demo@exemplo.com
+ATD-0044,CLI-0102,15/12/2026,WhatsApp,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,26/12/2026,demo@exemplo.com
+ATD-0045,CLI-0103,14/12/2026,Ligação,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,22/12/2026,demo@exemplo.com
+ATD-0046,CLI-0104,13/12/2026,E-mail,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,22/12/2026,demo@exemplo.com
+ATD-0047,CLI-0105,12/12/2026,WhatsApp,Financeiro,Revisor,Cliente informado sobre parcelas em atraso; pediu prazo para verificar.,Contato de cobrança,19/12/2026,demo@exemplo.com
+ATD-0048,CLI-0107,10/12/2026,Ligação,Jurídico,Jurídico,Sem retorno após três tentativas; caso repassado ao Jurídico.,Aguardar análise do Jurídico,28/12/2026,demo@exemplo.com
+ATD-0049,CLI-0108,09/12/2026,E-mail,Financeiro,Analista Financeiro,Acordo confirmado; boletos do parcelamento enviados.,Acompanhar parcelas,25/12/2026,demo@exemplo.com
+ATD-0050,CLI-0109,17/12/2026,WhatsApp,Financeiro,Revisor,Cliente propôs parcelar o saldo em novas parcelas.,Retornar proposta,23/12/2026,demo@exemplo.com

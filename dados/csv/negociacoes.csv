@@ -1,0 +1,17 @@
+ID,Cliente,Data,Tipo,Status,Valor negociado,Parcelas,Primeiro vencimento,Valor recuperado,Data do recebimento,Observações,Registrado por
+NEG-0001,CLI-0006,15/12/2026,Parcelamento,Em negociação,"1800,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0002,CLI-0007,14/12/2026,Parcelamento,Acordo firmado,"1500,00",3,28/12/2026,,,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0003,CLI-0015,13/12/2026,Parcelamento,Acordo firmado,"7500,00",6,28/12/2026,"1250,00",16/12/2026,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0004,CLI-0041,12/12/2026,Parcelamento,Em negociação,"450,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0005,CLI-0044,11/12/2026,Parcelamento,Acordo firmado,"600,00",3,28/12/2026,"200,00",16/12/2026,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0006,CLI-0048,10/12/2026,Parcelamento,Em negociação,"300,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0007,CLI-0049,09/12/2026,Parcelamento,Em negociação,"300,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0008,CLI-0054,08/12/2026,Parcelamento,Em negociação,"7500,00",6,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0009,CLI-0069,07/12/2026,Parcelamento,Em negociação,"200,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0010,CLI-0072,06/12/2026,Parcelamento,Acordo firmado,"2250,00",6,28/12/2026,,,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0011,CLI-0087,05/12/2026,Parcelamento,Em negociação,"1000,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0012,CLI-0095,04/12/2026,Parcelamento,Em negociação,"2000,00",6,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0013,CLI-0097,03/12/2026,Parcelamento,Em negociação,"300,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com
+NEG-0014,CLI-0099,02/12/2026,Parcelamento,Acordo firmado,"150,00",3,28/12/2026,,,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0015,CLI-0108,01/12/2026,Parcelamento,Acordo firmado,"10800,00",6,28/12/2026,"1800,00",16/12/2026,Entrada + parcelas mensais,demo@exemplo.com
+NEG-0016,CLI-0109,30/11/2026,Parcelamento,Em negociação,"400,00",3,28/12/2026,,,Aguardando contraproposta,demo@exemplo.com

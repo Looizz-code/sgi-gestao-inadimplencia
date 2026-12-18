@@ -1,0 +1,5 @@
+ID,Processo,Data,Andamento,Providência adotada,Prazo interno,Responsável,Registrado por
+AND-0001,JUR-0001,15/12/2026,Notificação extrajudicial entregue (confirmação de leitura).,"Aguardar prazo de 5 dias úteis; sem resposta, preparar execução do contrato.",20/12/2026,Jurídico,demo@exemplo.com
+AND-0002,JUR-0003,19/12/2026,Notificação extrajudicial entregue (confirmação de leitura).,"Aguardar prazo de 5 dias úteis; sem resposta, preparar execução do contrato.",24/12/2026,Jurídico,demo@exemplo.com
+AND-0003,JUR-0004,12/12/2026,Notificação extrajudicial entregue (confirmação de leitura).,"Aguardar prazo de 5 dias úteis; sem resposta, preparar execução do contrato.",17/12/2026,Jurídico,demo@exemplo.com
+AND-0004,JUR-0006,08/12/2026,Notificação extrajudicial entregue (confirmação de leitura).,"Aguardar prazo de 5 dias úteis; sem resposta, preparar execução do contrato.",13/12/2026,Jurídico,demo@exemplo.com

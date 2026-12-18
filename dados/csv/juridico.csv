@@ -1,0 +1,21 @@
+ID,Cliente,Data do encaminhamento,Etapa,Data da notificação,Meio da notificação,Número do processo,Vara ou tribunal,Responsável,Prazo interno,Observações,Registrado por
+JUR-0001,CLI-0010,13/12/2026,Notificação enviada,15/12/2026,WhatsApp e e-mail,,,Jurídico,20/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0002,CLI-0011,11/12/2026,Aguardando análise,,,,,Jurídico,18/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0003,CLI-0018,17/12/2026,Notificação enviada,19/12/2026,WhatsApp e e-mail,,,Jurídico,24/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0004,CLI-0022,10/12/2026,Notificação enviada,12/12/2026,WhatsApp e e-mail,,,Jurídico,17/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0005,CLI-0024,06/12/2026,Aguardando análise,,,,,Jurídico,13/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0006,CLI-0035,06/12/2026,Notificação enviada,08/12/2026,WhatsApp e e-mail,,,Jurídico,13/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0007,CLI-0038,07/12/2026,Notificação enviada,09/12/2026,WhatsApp e e-mail,,,Jurídico,14/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0008,CLI-0039,17/12/2026,Aguardando análise,,,,,Jurídico,24/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0009,CLI-0040,08/12/2026,Notificação enviada,10/12/2026,WhatsApp e e-mail,,,Jurídico,15/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0010,CLI-0051,12/12/2026,Aguardando análise,,,,,Jurídico,19/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0011,CLI-0053,17/12/2026,Aguardando análise,,,,,Jurídico,24/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0012,CLI-0059,10/12/2026,Notificação enviada,12/12/2026,WhatsApp e e-mail,,,Jurídico,17/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0013,CLI-0070,07/12/2026,Notificação enviada,09/12/2026,WhatsApp e e-mail,,,Jurídico,14/12/2026,Notificação extrajudicial enviada; prazo de 5 dias úteis.,demo@exemplo.com
+JUR-0014,CLI-0092,07/12/2026,Aguardando análise,,,,,Jurídico,14/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0015,CLI-0096,09/12/2026,Aguardando análise,,,,,Jurídico,16/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0016,CLI-0100,08/12/2026,Aguardando análise,,,,,Jurídico,15/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0017,CLI-0102,11/12/2026,Aguardando análise,,,,,Jurídico,18/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0018,CLI-0103,08/12/2026,Aguardando análise,,,,,Jurídico,15/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0019,CLI-0104,09/12/2026,Aguardando análise,,,,,Jurídico,16/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com
+JUR-0020,CLI-0107,10/12/2026,Aguardando análise,,,,,Jurídico,17/12/2026,Contrato conferido pelo Financeiro; aguardando análise.,demo@exemplo.com

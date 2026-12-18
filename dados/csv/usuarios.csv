@@ -1,0 +1,5 @@
+Email,Nome,Perfil,Setor,Ativo,Liberado por,Data da liberação
+diretoria@exemplo.com,Diretoria (demo),Diretoria,Diretoria,TRUE,diretoria@exemplo.com,01/12/2026
+financeiro@exemplo.com,Analista Financeiro (demo),Financeiro,Financeiro,TRUE,diretoria@exemplo.com,01/12/2026
+juridico@exemplo.com,Advogado (demo),Jurídico,Jurídico,TRUE,diretoria@exemplo.com,01/12/2026
+controladoria@exemplo.com,Controladoria (demo),Controladoria,Controladoria,TRUE,diretoria@exemplo.com,01/12/2026
